@@ -4,6 +4,8 @@ Jekyll is all about modularity. Therefore, it allows for the themes to be separa
 2. As a GitHub remote theme
 3. A fork of this repository
 
+In the interest of simplicity, we assume that you are starting a fresh blog.
+
 ## Install as a Ruby Gem
 
 This is the recommended method, not only because it is highly straight-forward, but also because all the updates made to the theme can automatically flow to your site.
@@ -31,7 +33,7 @@ paginate: 5
 
 Remove any other `theme:` lines in your `_config.yml`
 
-4. Create two pages, [`about.md`](https://github.com/theramiyer/typographical/blob/master/_pages/about.md) and [`archive.html`](https://github.com/theramiyer/typographical/blob/master/_pages/archive.html) under `_pages`. Copy the code from this repository. Not doing this will result in broken links in the navigation.
+4. Create two pages, `about.md` and `archive.md` under `_pages` with empty YAML. Not doing this will result in broken links in the navigation bar.
 
 Update generally happens through the Gemfile. When you perform a gem update, or bundle install (if you use bundler), gem metadata is fetched from https://rubygems.org. You would notice a Gemfile.lock file created within the home directory of your repository. This file controls the gem version as well. If you would like a certain gem updated, you may have to change the version in this file, or, rather, rename Gemfile.lock to something else, and then run bundle install.
 
