@@ -27,3 +27,5 @@ jekyll new .
 ```
 
 That should give you the basic site. We will start building our own blog from here.
+
+As a first step, replace the content in the default `_config.yml` with the content at the end of Installation.
