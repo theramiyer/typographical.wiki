@@ -2,7 +2,7 @@ Document map
 
 * [Home](https://github.com/theramiyer/typographical/wiki)
 * [[Getting Started|Getting-Started]]
-  * [Installing Jekyll](https://github.com/theramiyer/typographical/wiki/Getting-Started#installing-jekyll)
+  * [[Installing Jekyll|Getting-Started#installing-jekyll]]
   * [Building a new site](https://github.com/theramiyer/typographical/wiki/Getting-Started#building-a-new-site)
 * [[Installation|Installation]]
   * [Install as as Ruby Gem](https://github.com/theramiyer/typographical/wiki/Installation#install-as-a-ruby-gem)
