@@ -1,5 +1,3 @@
-Document map
-
 * [[Home|Home]]
 * [[Getting Started|Getting-Started]]
   * [[Installing Jekyll|Getting-Started#installing-jekyll]]
