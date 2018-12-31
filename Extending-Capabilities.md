@@ -83,9 +83,12 @@ maxrelatedposts: 3
 
 The `relatedpostsenabled` key controls whether related posts are to be shown or not. You can change the value to `false` if at some point you decide not to show related posts.
 
-The `tagrelationlevel` key controls how many tags should be in common between two posts for the other to appear under the one. In our example, the key is set to `2`. If two or more tags are common between two posts, they will be considered related.
+If you want the related posts with the defaults (_two_ common tags, _three_ related posts at a time), only add the `relatedpostsenabled` key and assign `true` to it.
 
-The `maxrelatedposts` key controls how many related posts appear at the end of a blog post. This way, your posts do not show forty related articles because all forty have at least two tags in common.
+Optionally, you can tweak the way related posts are picked. There are two keys that control this.
+
+1. The `tagrelationlevel` key controls how many tags should be in common between two posts for the other to appear under the one. In our example, the key is set to `2`. If two or more tags are common between two posts, they will be considered related. The default value for this key is `2`.
+2. The `maxrelatedposts` key controls how many related posts appear at the end of a blog post. This way, your posts do not show forty related articles because all forty have at least two tags in common. The default value for this key is `3`.
 
 ## Read time
 
