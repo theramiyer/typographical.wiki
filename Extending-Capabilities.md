@@ -7,7 +7,7 @@ The theme comes pre-built with some more features.
 5. Read time for each post on the home roll.
 6. Facebook, Twitter and podcast links.
 
-All of this configuration can be done in the `_config.yml` file. First, ensure you go through [Installation|Installation].
+All of this configuration can be done in the `_config.yml` file. First, ensure you go through [[Installation|Installation]].
 
 To add Google attribution, replace the value of the `google_plus` key under the author key.
 
@@ -30,7 +30,7 @@ google_analytics: UA-########-#
 
 ## Adding and customising the feed
 
-The jekyll-feed gem takes care of generating the entire feed for you. If you would like the feed to be automatically generated, there is no need to do anything, as long as you created a `Gemfile` as described in [Installation|Installation]. The `Gemfile` contains `jekyll-feed` as one of the gems and this gem will generate a feed XML at the root of your site.
+The jekyll-feed gem takes care of generating the entire feed for you. If you would like the feed to be automatically generated, there is no need to do anything, as long as you created a `Gemfile` as described in [[Installation|Installation]]. The `Gemfile` contains `jekyll-feed` as one of the gems and this gem will generate a feed XML at the root of your site.
 
 However, the feed that the `jekyll-feed` gem generates contains the complete post. This is not what some of us don't want. We would only like the first paragraph be output in the feed XML. In that case, copy the XML file from this repository and add it to the root of your site. There is no need to edit the `Gemfile`.
 
