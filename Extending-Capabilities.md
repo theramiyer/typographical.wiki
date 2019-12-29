@@ -105,7 +105,19 @@ wpm: 180 # read speed in words per minute
 The theme supports a Facebook link, a Twitter link and a podcast link. These links appear in the site's navigation bar. To enable these links, simply add values to the following keys:
 
 ```yaml
-facebook: theramiyer # just the username
-twitter: theramiyer # just the username
+author:
+    facebook: theramiyer # just the username
+    twitter: theramiyer # just the username
+
 podcasturl: `https://anchor.fm/theramiyer` # the entire URL
+```
+
+Note that the Twitter link feeds the `jekyll-seo-tag` gem as well. The Twitter handle must be added under the `author` key. Facebook has been moved to this to make sense. The Twitter username can be added to the post as well. Just follow the same YAML configuration. Also, `podcasturl` is an independent key.
+
+### Facebook Instant Articles
+
+This theme is compatible with Facebook Instant Articles. Use the `fbpageid` in your `config.yml` to configure this.
+
+```yaml
+fbpageid: "1000454112547845"
 ```
